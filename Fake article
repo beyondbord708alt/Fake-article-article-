@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digital Watch Weekly</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav {
+  background: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+nav span {
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.breaking {
+  background: red;
+  color: white;
+  padding: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  max-width: 1100px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+.main {
+  flex: 2;
+  background: white;
+  padding: 20px;
+}
+
+.sidebar {
+  flex: 1;
+  background: white;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 26px;
+}
+
+.meta {
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.article {
+  margin-bottom: 20px;
+}
+
+.article h3 {
+  margin: 0;
+}
+
+.warning {
+  background: #ffe6e6;
+  border: 1px solid red;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: gray;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>Digital Watch Weekly</header>
+
+<nav>
+  <span>Home</span>
+  <span>Technology</span>
+  <span>Security</span>
+  <span>World</span>
+  <span>Contact</span>
+</nav>
+
+<div class="breaking">
+  BREAKING: Students Report Strange Charges Linked to Study App
+</div>
+
+<div class="container">
+
+  <!-- MAIN ARTICLE -->
+  <div class="main">
+    <h1>📱 Study App or Silent Thief?</h1>
+    <div class="meta">By Staff Reporter | May 2026</div>
+
+    <p>
+      A popular study app known as <strong>“FocusFlow”</strong> is at the center of a fictional investigation after users reported mysterious charges appearing in their bank accounts.
+    </p>
+
+    <p>
+      The app claims to boost productivity with smart tools and AI study planning, but some users say they noticed small unexplained payments over time.
+    </p>
+
+    <blockquote>
+      “At first it helped me focus. Then I saw random charges—small, but repeated.”
+    </blockquote>
+
+    <h2>🔍 What Experts Say</h2>
+    <p>
+      Fictional cybersecurity analysts suggest the app may run hidden background processes and perform micro-transactions that go unnoticed.
+    </p>
+
+    <h2>⚠️ Warning Signs</h2>
+    <ul>
+      <li>Unexpected charges</li>
+      <li>Unusual permissions</li>
+      <li>Background activity</li>
+    </ul>
+
+    <div class="warning">
+      ⚠️ This article is fictional and for demonstration purposes only.
+    </div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>Latest News</h2>
+
+    <div class="article">
+      <h3>🔐 New Malware Targets Students</h3>
+      <p>Experts warn about rising threats in education apps.</p>
+    </div>
+
+    <div class="article">
+      <h3>📊 AI Study Tools Surge in Popularity</h3>
+      <p>Millions of students now rely on smart apps daily.</p>
+    </div>
+
+    <div class="article">
+      <h3>💳 Online Scams Increasing</h3>
+      <p>Authorities advise caution with unknown apps.</p>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+© 2026 Digital Watch Weekly — Fictional News Site
+</footer>
+
+</body>
+</html>
